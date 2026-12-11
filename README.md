@@ -121,7 +121,7 @@ Customize or manage your installation anytime via `gnubg-neon.sh`:
 
 ## 📄 License
 
-* [![License: GPL v3](https://shields.io)](LICENSE)  **🄯** ![All Lights Returned](https://shields.io) **©** [postsonde](https://github.io)·
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
 
 ---
 
