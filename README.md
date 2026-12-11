@@ -1,6 +1,7 @@
 # 🎲🎲 gnubg-neon ╰•̀ω•́╯
 > **⚡ RAW INTERFACE // postsonde·**<br>
-> **Communication is just noise until you decode the signal.**<br>
+> **Communication is just noise until you decode the signal.**
+<br><br>
 > **The First Interactive 256-Color Neon Theme, Custom Checker & Smart-Move TUI Suite for GNU Backgammon (`gnubg -t`).**
 
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
